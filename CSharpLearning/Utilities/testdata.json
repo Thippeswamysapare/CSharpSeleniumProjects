@@ -1,0 +1,10 @@
+{
+"url" : "https://parabank.parasoft.com/parabank/index.htm",
+"username": "abc2",
+"password": "Pass@1234",
+"accountType" : "SAVINGS",
+"invalidUsername": "abc11",
+"invalidPassword": "pass@12345677",
+"expectedErrorTest": "Error!",
+"expectedMessageOnPage" : "An internal error has occurred and has been logged."
+}
